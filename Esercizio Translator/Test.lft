@@ -1,0 +1,6 @@
+read [x] ;
+conditional [
+    option (> x 10) do print [100]
+    option (< x 5) do print [0]
+]
+else print [7] end
